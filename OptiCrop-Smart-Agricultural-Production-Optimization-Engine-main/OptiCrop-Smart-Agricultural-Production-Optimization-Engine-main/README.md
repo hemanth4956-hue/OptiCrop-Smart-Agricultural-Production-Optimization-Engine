@@ -513,16 +513,15 @@ If you add more features, update:
 
 This project is released under the **MIT License** for educational and demonstration purposes.
 
-Copyright © 2026 **BURLAGADDA RAJENDRA**
+Copyright © 2026 **HEMANTH KUMAR REDDY KATIREDDY**
 
 ---
 
 ## 👤 Author
 
-**BURLAGADDA RAJENDRA**
+**HEMANTH KUMAR REDDY KATIREDDY**
 
-- GitHub ID: [@Rajendra-523](https://github.com/Rajendra-523)
-- GitHub Profile: [https://github.com/Rajendra-523](https://github.com/Rajendra-523)
+- GitHub Profile: [ https://github.com/hemanth4956-hue ]
 
 ---
 
